@@ -1,9 +1,9 @@
-; Title: Meta Gen rpz blacklist
-; Last modified: 28 Nov 2026 10:59 UTC
+; Title: MetaGen rpz blacklist
+; Last modified: 29 Nov 2026 07:03 UTC
 ; Expires: 1 day
 ; Author: smi-falcon
-; Homepage: https://github.com/smi-falcon/Meta-Gen-Blacklist
-; Records: 146692
+; Homepage: https://github.com/smi-falcon/MetaGen-Blacklist
+; Records: 146710
 
 ; Converted from hosts format to RPZ
 ; Original format: hosts (0.0.0.0 domain)
@@ -220524,6 +220524,8 @@ rr1---sn-ntqe6nes.googlevideo.com CNAME .
 *.rr1---sn-ntqe6nes.googlevideo.com CNAME .
 rr1---sn-o097znzd.googlevideo.com CNAME .
 *.rr1---sn-o097znzd.googlevideo.com CNAME .
+rr1---sn-ojq4f5-11.googlevideo.com CNAME .
+*.rr1---sn-ojq4f5-11.googlevideo.com CNAME .
 rr1---sn-ojq4f5-1t.googlevideo.com CNAME .
 *.rr1---sn-ojq4f5-1t.googlevideo.com CNAME .
 rr1---sn-ojq4f5-51.googlevideo.com CNAME .
@@ -220554,6 +220556,8 @@ rr1---sn-q4fl6nd6.googlevideo.com CNAME .
 *.rr1---sn-q4fl6nd6.googlevideo.com CNAME .
 rr1---sn-q4fl6nd7.googlevideo.com CNAME .
 *.rr1---sn-q4fl6nd7.googlevideo.com CNAME .
+rr1---sn-q4fl6ndl.googlevideo.com CNAME .
+*.rr1---sn-q4fl6ndl.googlevideo.com CNAME .
 rr1---sn-q4fl6ndz.googlevideo.com CNAME .
 *.rr1---sn-q4fl6ndz.googlevideo.com CNAME .
 rr1---sn-q4fl6ns6.googlevideo.com CNAME .
@@ -220616,6 +220620,8 @@ rr1---sn-q4fzenls.googlevideo.com CNAME .
 *.rr1---sn-q4fzenls.googlevideo.com CNAME .
 rr1---sn-q4fzenlz.googlevideo.com CNAME .
 *.rr1---sn-q4fzenlz.googlevideo.com CNAME .
+rr1---sn-qja5mc-5v.googlevideo.com CNAME .
+*.rr1---sn-qja5mc-5v.googlevideo.com CNAME .
 rr1---sn-t0a7lnee.googlevideo.com CNAME .
 *.rr1---sn-t0a7lnee.googlevideo.com CNAME .
 rr1---sn-uhvcpax0n5-nh46.googlevideo.com CNAME .
@@ -220654,6 +220660,8 @@ rr2---sn-2oq4f5-cv.googlevideo.com CNAME .
 *.rr2---sn-2oq4f5-cv.googlevideo.com CNAME .
 rr2---sn-4g5edn6r.googlevideo.com CNAME .
 *.rr2---sn-4g5edn6r.googlevideo.com CNAME .
+rr2---sn-4g5ednz7.googlevideo.com CNAME .
+*.rr2---sn-4g5ednz7.googlevideo.com CNAME .
 rr2---sn-5hne6n6e.googlevideo.com CNAME .
 *.rr2---sn-5hne6n6e.googlevideo.com CNAME .
 rr2---sn-5hnednss.googlevideo.com CNAME .
@@ -220744,6 +220752,8 @@ rr2---sn-q4fl6ndl.googlevideo.com CNAME .
 *.rr2---sn-q4fl6ndl.googlevideo.com CNAME .
 rr2---sn-q4fl6ndz.googlevideo.com CNAME .
 *.rr2---sn-q4fl6ndz.googlevideo.com CNAME .
+rr2---sn-q4fl6nlz.googlevideo.com CNAME .
+*.rr2---sn-q4fl6nlz.googlevideo.com CNAME .
 rr2---sn-q4fl6ns6.googlevideo.com CNAME .
 *.rr2---sn-q4fl6ns6.googlevideo.com CNAME .
 rr2---sn-q4fl6ns7.googlevideo.com CNAME .
@@ -220784,6 +220794,8 @@ rr2---sn-q4fzen7y.googlevideo.com CNAME .
 *.rr2---sn-q4fzen7y.googlevideo.com CNAME .
 rr2---sn-q4fzene7.googlevideo.com CNAME .
 *.rr2---sn-q4fzene7.googlevideo.com CNAME .
+rr2---sn-q4fzened.googlevideo.com CNAME .
+*.rr2---sn-q4fzened.googlevideo.com CNAME .
 rr2---sn-q4fzenee.googlevideo.com CNAME .
 *.rr2---sn-q4fzenee.googlevideo.com CNAME .
 rr2---sn-q4fzener.googlevideo.com CNAME .
@@ -220842,6 +220854,8 @@ rr3---sn-2oq4f5-cc.googlevideo.com CNAME .
 *.rr3---sn-2oq4f5-cc.googlevideo.com CNAME .
 rr3---sn-2oq4f5-cv.googlevideo.com CNAME .
 *.rr3---sn-2oq4f5-cv.googlevideo.com CNAME .
+rr3---sn-5hne6nzd.googlevideo.com CNAME .
+*.rr3---sn-5hne6nzd.googlevideo.com CNAME .
 rr3---sn-5hnednsz.googlevideo.com CNAME .
 *.rr3---sn-5hnednsz.googlevideo.com CNAME .
 rr3---sn-5hnekn7l.googlevideo.com CNAME .
@@ -220888,12 +220902,16 @@ rr3---sn-ojq4f5-18.googlevideo.com CNAME .
 *.rr3---sn-ojq4f5-18.googlevideo.com CNAME .
 rr3---sn-ojq4f5-1f.googlevideo.com CNAME .
 *.rr3---sn-ojq4f5-1f.googlevideo.com CNAME .
+rr3---sn-ojq4f5-1m.googlevideo.com CNAME .
+*.rr3---sn-ojq4f5-1m.googlevideo.com CNAME .
 rr3---sn-ojq4f5-51.googlevideo.com CNAME .
 *.rr3---sn-ojq4f5-51.googlevideo.com CNAME .
 rr3---sn-ojq4f5-5f.googlevideo.com CNAME .
 *.rr3---sn-ojq4f5-5f.googlevideo.com CNAME .
 rr3---sn-ojq4f5-5g.googlevideo.com CNAME .
 *.rr3---sn-ojq4f5-5g.googlevideo.com CNAME .
+rr3---sn-ojq4f5-5p.googlevideo.com CNAME .
+*.rr3---sn-ojq4f5-5p.googlevideo.com CNAME .
 rr3---sn-ojq4f5-5t.googlevideo.com CNAME .
 *.rr3---sn-ojq4f5-5t.googlevideo.com CNAME .
 rr3---sn-ojq4f5-5v.googlevideo.com CNAME .
@@ -220912,10 +220930,14 @@ rr3---sn-ojq4f5-cp.googlevideo.com CNAME .
 *.rr3---sn-ojq4f5-cp.googlevideo.com CNAME .
 rr3---sn-ojq4f5-cv.googlevideo.com CNAME .
 *.rr3---sn-ojq4f5-cv.googlevideo.com CNAME .
+rr3---sn-ojq4f5-cw.googlevideo.com CNAME .
+*.rr3---sn-ojq4f5-cw.googlevideo.com CNAME .
 rr3---sn-q4fl6n66.googlevideo.com CNAME .
 *.rr3---sn-q4fl6n66.googlevideo.com CNAME .
 rr3---sn-q4fl6n6d.googlevideo.com CNAME .
 *.rr3---sn-q4fl6n6d.googlevideo.com CNAME .
+rr3---sn-q4fl6n6r.googlevideo.com CNAME .
+*.rr3---sn-q4fl6n6r.googlevideo.com CNAME .
 rr3---sn-q4fl6n6s.googlevideo.com CNAME .
 *.rr3---sn-q4fl6n6s.googlevideo.com CNAME .
 rr3---sn-q4fl6n6y.googlevideo.com CNAME .
@@ -221106,6 +221128,8 @@ rr4---sn-ntqe6nee.googlevideo.com CNAME .
 *.rr4---sn-ntqe6nee.googlevideo.com CNAME .
 rr4---sn-ojq4f5-18.googlevideo.com CNAME .
 *.rr4---sn-ojq4f5-18.googlevideo.com CNAME .
+rr4---sn-ojq4f5-1f.googlevideo.com CNAME .
+*.rr4---sn-ojq4f5-1f.googlevideo.com CNAME .
 rr4---sn-ojq4f5-1m.googlevideo.com CNAME .
 *.rr4---sn-ojq4f5-1m.googlevideo.com CNAME .
 rr4---sn-ojq4f5-51.googlevideo.com CNAME .
@@ -221124,6 +221148,8 @@ rr4---sn-ojq4f5-5v.googlevideo.com CNAME .
 *.rr4---sn-ojq4f5-5v.googlevideo.com CNAME .
 rr4---sn-ojq4f5-c2.googlevideo.com CNAME .
 *.rr4---sn-ojq4f5-c2.googlevideo.com CNAME .
+rr4---sn-ojq4f5-ch.googlevideo.com CNAME .
+*.rr4---sn-ojq4f5-ch.googlevideo.com CNAME .
 rr4---sn-ojq4f5-cn.googlevideo.com CNAME .
 *.rr4---sn-ojq4f5-cn.googlevideo.com CNAME .
 rr4---sn-ojq4f5-co.googlevideo.com CNAME .
@@ -221160,6 +221186,8 @@ rr4---sn-q4fl6nzy.googlevideo.com CNAME .
 *.rr4---sn-q4fl6nzy.googlevideo.com CNAME .
 rr4---sn-q4flrn7r.googlevideo.com CNAME .
 *.rr4---sn-q4flrn7r.googlevideo.com CNAME .
+rr4---sn-q4flrne6.googlevideo.com CNAME .
+*.rr4---sn-q4flrne6.googlevideo.com CNAME .
 rr4---sn-q4flrnek.googlevideo.com CNAME .
 *.rr4---sn-q4flrnek.googlevideo.com CNAME .
 rr4---sn-q4flrnel.googlevideo.com CNAME .
@@ -221328,6 +221356,8 @@ rr5---sn-ojq4f5-1m.googlevideo.com CNAME .
 *.rr5---sn-ojq4f5-1m.googlevideo.com CNAME .
 rr5---sn-ojq4f5-51.googlevideo.com CNAME .
 *.rr5---sn-ojq4f5-51.googlevideo.com CNAME .
+rr5---sn-ojq4f5-52.googlevideo.com CNAME .
+*.rr5---sn-ojq4f5-52.googlevideo.com CNAME .
 rr5---sn-ojq4f5-58.googlevideo.com CNAME .
 *.rr5---sn-ojq4f5-58.googlevideo.com CNAME .
 rr5---sn-ojq4f5-59.googlevideo.com CNAME .
@@ -221362,6 +221392,8 @@ rr5---sn-q4fl6n6y.googlevideo.com CNAME .
 *.rr5---sn-q4fl6n6y.googlevideo.com CNAME .
 rr5---sn-q4fl6n6z.googlevideo.com CNAME .
 *.rr5---sn-q4fl6n6z.googlevideo.com CNAME .
+rr5---sn-q4fl6nd7.googlevideo.com CNAME .
+*.rr5---sn-q4fl6nd7.googlevideo.com CNAME .
 rr5---sn-q4fl6ndl.googlevideo.com CNAME .
 *.rr5---sn-q4fl6ndl.googlevideo.com CNAME .
 rr5---sn-q4fl6ndz.googlevideo.com CNAME .
@@ -221404,6 +221436,8 @@ rr5---sn-q4flrnsd.googlevideo.com CNAME .
 *.rr5---sn-q4flrnsd.googlevideo.com CNAME .
 rr5---sn-q4flrnsk.googlevideo.com CNAME .
 *.rr5---sn-q4flrnsk.googlevideo.com CNAME .
+rr5---sn-q4flrnss.googlevideo.com CNAME .
+*.rr5---sn-q4flrnss.googlevideo.com CNAME .
 rr5---sn-q4fzen7e.googlevideo.com CNAME .
 *.rr5---sn-q4fzen7e.googlevideo.com CNAME .
 rr5---sn-q4fzen7l.googlevideo.com CNAME .
@@ -221412,6 +221446,8 @@ rr5---sn-q4fzen7s.googlevideo.com CNAME .
 *.rr5---sn-q4fzen7s.googlevideo.com CNAME .
 rr5---sn-q4fzen7y.googlevideo.com CNAME .
 *.rr5---sn-q4fzen7y.googlevideo.com CNAME .
+rr5---sn-q4fzene6.googlevideo.com CNAME .
+*.rr5---sn-q4fzene6.googlevideo.com CNAME .
 rr5---sn-q4fzene7.googlevideo.com CNAME .
 *.rr5---sn-q4fzene7.googlevideo.com CNAME .
 rr5---sn-q4fzenek.googlevideo.com CNAME .

@@ -1,9 +1,9 @@
-# Title: Meta Gen ipv6 blacklist
-# Last modified: 28 Nov 2026 10:59 UTC
+# Title: MetaGen ipv6 blacklist
+# Last modified: 29 Nov 2026 07:03 UTC
 # Expires: 1 day
 # Author: smi-falcon
-# Homepage: https://github.com/smi-falcon/Meta-Gen-Blacklist
-# Records: 288474
+# Homepage: https://github.com/smi-falcon/MetaGen-Blacklist
+# Records: 288492
 
 # Converted from hosts format to IPv6
 # Original format: hosts (0.0.0.0 domain)
@@ -392154,6 +392154,8 @@
 :: rr1---sn-ntqe6nes.googlevideo.com
 0.0.0.0 rr1---sn-o097znzd.googlevideo.com
 :: rr1---sn-o097znzd.googlevideo.com
+0.0.0.0 rr1---sn-ojq4f5-11.googlevideo.com
+:: rr1---sn-ojq4f5-11.googlevideo.com
 0.0.0.0 rr1---sn-ojq4f5-1t.googlevideo.com
 :: rr1---sn-ojq4f5-1t.googlevideo.com
 0.0.0.0 rr1---sn-ojq4f5-51.googlevideo.com
@@ -392184,6 +392186,8 @@
 :: rr1---sn-q4fl6nd6.googlevideo.com
 0.0.0.0 rr1---sn-q4fl6nd7.googlevideo.com
 :: rr1---sn-q4fl6nd7.googlevideo.com
+0.0.0.0 rr1---sn-q4fl6ndl.googlevideo.com
+:: rr1---sn-q4fl6ndl.googlevideo.com
 0.0.0.0 rr1---sn-q4fl6ndz.googlevideo.com
 :: rr1---sn-q4fl6ndz.googlevideo.com
 0.0.0.0 rr1---sn-q4fl6ns6.googlevideo.com
@@ -392246,6 +392250,8 @@
 :: rr1---sn-q4fzenls.googlevideo.com
 0.0.0.0 rr1---sn-q4fzenlz.googlevideo.com
 :: rr1---sn-q4fzenlz.googlevideo.com
+0.0.0.0 rr1---sn-qja5mc-5v.googlevideo.com
+:: rr1---sn-qja5mc-5v.googlevideo.com
 0.0.0.0 rr1---sn-t0a7lnee.googlevideo.com
 :: rr1---sn-t0a7lnee.googlevideo.com
 0.0.0.0 rr1---sn-uhvcpax0n5-nh46.googlevideo.com
@@ -392292,6 +392298,8 @@
 :: rr2---sn-2oq4f5-cv.googlevideo.com
 0.0.0.0 rr2---sn-4g5edn6r.googlevideo.com
 :: rr2---sn-4g5edn6r.googlevideo.com
+0.0.0.0 rr2---sn-4g5ednz7.googlevideo.com
+:: rr2---sn-4g5ednz7.googlevideo.com
 0.0.0.0 rr2---sn-5hne6n6e.googlevideo.com
 :: rr2---sn-5hne6n6e.googlevideo.com
 0.0.0.0 rr2---sn-5hnednss.googlevideo.com
@@ -392382,6 +392390,8 @@
 :: rr2---sn-q4fl6ndl.googlevideo.com
 0.0.0.0 rr2---sn-q4fl6ndz.googlevideo.com
 :: rr2---sn-q4fl6ndz.googlevideo.com
+0.0.0.0 rr2---sn-q4fl6nlz.googlevideo.com
+:: rr2---sn-q4fl6nlz.googlevideo.com
 0.0.0.0 rr2---sn-q4fl6ns6.googlevideo.com
 :: rr2---sn-q4fl6ns6.googlevideo.com
 0.0.0.0 rr2---sn-q4fl6ns7.googlevideo.com
@@ -392422,6 +392432,8 @@
 :: rr2---sn-q4fzen7y.googlevideo.com
 0.0.0.0 rr2---sn-q4fzene7.googlevideo.com
 :: rr2---sn-q4fzene7.googlevideo.com
+0.0.0.0 rr2---sn-q4fzened.googlevideo.com
+:: rr2---sn-q4fzened.googlevideo.com
 0.0.0.0 rr2---sn-q4fzenee.googlevideo.com
 :: rr2---sn-q4fzenee.googlevideo.com
 0.0.0.0 rr2---sn-q4fzener.googlevideo.com
@@ -392486,6 +392498,8 @@
 :: rr3---sn-2oq4f5-cc.googlevideo.com
 0.0.0.0 rr3---sn-2oq4f5-cv.googlevideo.com
 :: rr3---sn-2oq4f5-cv.googlevideo.com
+0.0.0.0 rr3---sn-5hne6nzd.googlevideo.com
+:: rr3---sn-5hne6nzd.googlevideo.com
 0.0.0.0 rr3---sn-5hnednsz.googlevideo.com
 :: rr3---sn-5hnednsz.googlevideo.com
 0.0.0.0 rr3---sn-5hnekn7l.googlevideo.com
@@ -392532,12 +392546,16 @@
 :: rr3---sn-ojq4f5-18.googlevideo.com
 0.0.0.0 rr3---sn-ojq4f5-1f.googlevideo.com
 :: rr3---sn-ojq4f5-1f.googlevideo.com
+0.0.0.0 rr3---sn-ojq4f5-1m.googlevideo.com
+:: rr3---sn-ojq4f5-1m.googlevideo.com
 0.0.0.0 rr3---sn-ojq4f5-51.googlevideo.com
 :: rr3---sn-ojq4f5-51.googlevideo.com
 0.0.0.0 rr3---sn-ojq4f5-5f.googlevideo.com
 :: rr3---sn-ojq4f5-5f.googlevideo.com
 0.0.0.0 rr3---sn-ojq4f5-5g.googlevideo.com
 :: rr3---sn-ojq4f5-5g.googlevideo.com
+0.0.0.0 rr3---sn-ojq4f5-5p.googlevideo.com
+:: rr3---sn-ojq4f5-5p.googlevideo.com
 0.0.0.0 rr3---sn-ojq4f5-5t.googlevideo.com
 :: rr3---sn-ojq4f5-5t.googlevideo.com
 0.0.0.0 rr3---sn-ojq4f5-5v.googlevideo.com
@@ -392556,10 +392574,14 @@
 :: rr3---sn-ojq4f5-cp.googlevideo.com
 0.0.0.0 rr3---sn-ojq4f5-cv.googlevideo.com
 :: rr3---sn-ojq4f5-cv.googlevideo.com
+0.0.0.0 rr3---sn-ojq4f5-cw.googlevideo.com
+:: rr3---sn-ojq4f5-cw.googlevideo.com
 0.0.0.0 rr3---sn-q4fl6n66.googlevideo.com
 :: rr3---sn-q4fl6n66.googlevideo.com
 0.0.0.0 rr3---sn-q4fl6n6d.googlevideo.com
 :: rr3---sn-q4fl6n6d.googlevideo.com
+0.0.0.0 rr3---sn-q4fl6n6r.googlevideo.com
+:: rr3---sn-q4fl6n6r.googlevideo.com
 0.0.0.0 rr3---sn-q4fl6n6s.googlevideo.com
 :: rr3---sn-q4fl6n6s.googlevideo.com
 0.0.0.0 rr3---sn-q4fl6n6y.googlevideo.com
@@ -392756,6 +392778,8 @@
 :: rr4---sn-ntqe6nee.googlevideo.com
 0.0.0.0 rr4---sn-ojq4f5-18.googlevideo.com
 :: rr4---sn-ojq4f5-18.googlevideo.com
+0.0.0.0 rr4---sn-ojq4f5-1f.googlevideo.com
+:: rr4---sn-ojq4f5-1f.googlevideo.com
 0.0.0.0 rr4---sn-ojq4f5-1m.googlevideo.com
 :: rr4---sn-ojq4f5-1m.googlevideo.com
 0.0.0.0 rr4---sn-ojq4f5-51.googlevideo.com
@@ -392774,6 +392798,8 @@
 :: rr4---sn-ojq4f5-5v.googlevideo.com
 0.0.0.0 rr4---sn-ojq4f5-c2.googlevideo.com
 :: rr4---sn-ojq4f5-c2.googlevideo.com
+0.0.0.0 rr4---sn-ojq4f5-ch.googlevideo.com
+:: rr4---sn-ojq4f5-ch.googlevideo.com
 0.0.0.0 rr4---sn-ojq4f5-cn.googlevideo.com
 :: rr4---sn-ojq4f5-cn.googlevideo.com
 0.0.0.0 rr4---sn-ojq4f5-co.googlevideo.com
@@ -392810,6 +392836,8 @@
 :: rr4---sn-q4fl6nzy.googlevideo.com
 0.0.0.0 rr4---sn-q4flrn7r.googlevideo.com
 :: rr4---sn-q4flrn7r.googlevideo.com
+0.0.0.0 rr4---sn-q4flrne6.googlevideo.com
+:: rr4---sn-q4flrne6.googlevideo.com
 0.0.0.0 rr4---sn-q4flrnek.googlevideo.com
 :: rr4---sn-q4flrnek.googlevideo.com
 0.0.0.0 rr4---sn-q4flrnel.googlevideo.com
@@ -392984,6 +393012,8 @@
 :: rr5---sn-ojq4f5-1m.googlevideo.com
 0.0.0.0 rr5---sn-ojq4f5-51.googlevideo.com
 :: rr5---sn-ojq4f5-51.googlevideo.com
+0.0.0.0 rr5---sn-ojq4f5-52.googlevideo.com
+:: rr5---sn-ojq4f5-52.googlevideo.com
 0.0.0.0 rr5---sn-ojq4f5-58.googlevideo.com
 :: rr5---sn-ojq4f5-58.googlevideo.com
 0.0.0.0 rr5---sn-ojq4f5-59.googlevideo.com
@@ -393018,6 +393048,8 @@
 :: rr5---sn-q4fl6n6y.googlevideo.com
 0.0.0.0 rr5---sn-q4fl6n6z.googlevideo.com
 :: rr5---sn-q4fl6n6z.googlevideo.com
+0.0.0.0 rr5---sn-q4fl6nd7.googlevideo.com
+:: rr5---sn-q4fl6nd7.googlevideo.com
 0.0.0.0 rr5---sn-q4fl6ndl.googlevideo.com
 :: rr5---sn-q4fl6ndl.googlevideo.com
 0.0.0.0 rr5---sn-q4fl6ndz.googlevideo.com
@@ -393060,6 +393092,8 @@
 :: rr5---sn-q4flrnsd.googlevideo.com
 0.0.0.0 rr5---sn-q4flrnsk.googlevideo.com
 :: rr5---sn-q4flrnsk.googlevideo.com
+0.0.0.0 rr5---sn-q4flrnss.googlevideo.com
+:: rr5---sn-q4flrnss.googlevideo.com
 0.0.0.0 rr5---sn-q4fzen7e.googlevideo.com
 :: rr5---sn-q4fzen7e.googlevideo.com
 0.0.0.0 rr5---sn-q4fzen7l.googlevideo.com
@@ -393068,6 +393102,8 @@
 :: rr5---sn-q4fzen7s.googlevideo.com
 0.0.0.0 rr5---sn-q4fzen7y.googlevideo.com
 :: rr5---sn-q4fzen7y.googlevideo.com
+0.0.0.0 rr5---sn-q4fzene6.googlevideo.com
+:: rr5---sn-q4fzene6.googlevideo.com
 0.0.0.0 rr5---sn-q4fzene7.googlevideo.com
 :: rr5---sn-q4fzene7.googlevideo.com
 0.0.0.0 rr5---sn-q4fzenek.googlevideo.com
