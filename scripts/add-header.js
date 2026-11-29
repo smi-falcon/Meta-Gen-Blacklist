@@ -29,11 +29,11 @@ const minutes = String(now.getUTCMinutes()).padStart(2, '0')
 const lastModified = `${day} ${month} ${year} ${hours}:${minutes} UTC`
 
 const header = [
-	'! Title: Meta Gen adblock blacklist',
+	'! Title: MetaGen adblock blacklist',
 	`! Last modified: ${lastModified}`,
 	'! Expires: 1 day',
 	'! Author: smi-falcon',
-	'! Homepage: https://github.com/smi-falcon/Meta-Gen-Blacklist',
+	'! Homepage: https://github.com/smi-falcon/MetaGen-Blacklist',
 	`! Records: ${records}`,
 	'',
 	'! Converted from hosts format to AdBlock/AdGuard syntax',
