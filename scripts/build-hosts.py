@@ -16,12 +16,13 @@ USER_AGENT = (
 SOURCES = [
     "https://adaway.org/hosts.txt",
     "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
-    "https://raw.githubusercontent.com/hoshsadiq/adblock-nocoin-list/master/hosts.txt",
-    "https://gitlab.com/nobodysu/spyware-hosts/raw/master/lists/android-basic.txt",
-    "https://gitlab.com/AuroraOSS/AppWarden/-/raw/master/hosts/warden_trackers.txt",
-    "https://perflyst.github.io/PiHoleBlocklist/SmartTV.txt",
-    "https://raw.githubusercontent.com/kboghdady/youTube_ads_4_pi-hole/master/black.list",
     "https://raw.githubusercontent.com/badmojr/1Hosts/master/Lite/hosts.txt",
+    "https://raw.githubusercontent.com/sjhgvr/oisd/main/domainswild_small.txt",
+    "https://raw.githubusercontent.com/hoshsadiq/adblock-nocoin-list/master/hosts.txt",
+    "https://raw.githubusercontent.com/Perflyst/PiHoleBlocklist/master/SmartTV.txt",
+    "https://raw.githubusercontent.com/kboghdady/youTube_ads_4_pi-hole/master/black.list",
+    "https://gitlab.com/AuroraOSS/AppWarden/-/raw/master/hosts/warden_trackers.txt",
+    "https://gitlab.com/nobodysu/spyware-hosts/raw/master/lists/android-basic.txt",
 ]
 
 DOWNLOAD_ATTEMPTS = 4
@@ -130,7 +131,7 @@ def build_output(domains):
     )
     records = len(domains) + 2  # blocking domains + localhost entries
     lines = [
-        "!Title: Meta Gen hosts blacklist",
+        "!Title: MetaGen hosts blacklist",
         f"!Last modified: {last_modified}",
         "!Expires: 1 day",
         f"!Records: {records}",
