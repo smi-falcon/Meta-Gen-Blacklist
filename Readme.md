@@ -4,7 +4,7 @@
 
 ## Источник
 
-Всеобъемлющий список, который объединяет: AdAway, StevenBlack Unified, 1Hosts Lite, OISD Small, NoCoin, SmartTV, YouTube Ads, AppWarden Trackers, nobodysu Android.
+Всеобъемлющий список, который объединяет: AdAway, StevenBlack Unified, HaGeZi's Multi Normal, 1Hosts Lite, OISD Small, NoCoin, SmartTV, YouTube Ads, AppWarden Trackers, nobodysu Android.
 
 ## Ссылки
 
