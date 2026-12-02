@@ -16,6 +16,7 @@ USER_AGENT = (
 SOURCES = [
     "https://adaway.org/hosts.txt",
     "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
+    "https://raw.githubusercontent.com/hagezi/dns-blocklists/refs/heads/main/wildcard/multi-onlydomains.txt",
     "https://raw.githubusercontent.com/badmojr/1Hosts/master/Lite/hosts.txt",
     "https://raw.githubusercontent.com/sjhgvr/oisd/main/domainswild_small.txt",
     "https://raw.githubusercontent.com/hoshsadiq/adblock-nocoin-list/master/hosts.txt",
